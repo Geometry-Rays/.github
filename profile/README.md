@@ -9,6 +9,6 @@
  Please go check out the original game if you can. Its amazing and I (Puppet) love it a lot.
 
 # Contact
- To contact me (puppet) for geometry rays related matters ping me in the discord.
+ To contact me (puppet) for geometry rays related matters ping me in [the discord](https://discord.gg/9B3pY3aCpT).
 
- To contact me (puppet) for non geometry rays related matters message me on discord at marineacousticimgay (you have to be in the discord)
+ To contact me (puppet) for non geometry rays related matters message me on discord at sammybiglizard
